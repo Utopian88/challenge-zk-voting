@@ -1,0 +1,66 @@
+{
+  "name": "se-2",
+  "version": "0.0.1",
+  "private": true,
+  "workspaces": {
+    "packages": [
+      "packages/*"
+    ]
+  },
+  "scripts": {
+    "account": "npm run hardhat:account",
+    "account:generate": "npm run account:generate --workspace @se-2/hardhat",
+    "account:import": "npm run account:import --workspace @se-2/hardhat",
+    "account:reveal-pk": "npm run account:reveal-pk --workspace @se-2/hardhat",
+    "chain": "npm run hardhat:chain",
+    "compile": "npm run hardhat:compile",
+    "deploy": "npm run hardhat:deploy",
+    "fork": "npm run hardhat:fork",
+    "format": "npm run next:format --workspace @se-2/nextjs && npm run hardhat:format --workspace @se-2/hardhat",
+    "generate": "npm run account:generate",
+    "hardhat:account": "npm run account --workspace @se-2/hardhat",
+    "hardhat:chain": "npm run chain --workspace @se-2/hardhat",
+    "hardhat:check-types": "npm run check-types --workspace @se-2/hardhat",
+    "hardhat:clean": "npm run clean --workspace @se-2/hardhat",
+    "hardhat:compile": "npm run compile --workspace @se-2/hardhat",
+    "hardhat:deploy": "npm run deploy --workspace @se-2/hardhat",
+    "hardhat:flatten": "npm run flatten --workspace @se-2/hardhat",
+    "hardhat:fork": "npm run fork --workspace @se-2/hardhat",
+    "hardhat:format": "npm run format --workspace @se-2/hardhat",
+    "hardhat:generate": "npm run generate --workspace @se-2/hardhat",
+    "hardhat:hardhat-verify": "npm run hardhat-verify --workspace @se-2/hardhat",
+    "hardhat:lint": "npm run lint --workspace @se-2/hardhat",
+    "hardhat:lint-staged": "npm run lint-staged --workspace @se-2/hardhat",
+    "hardhat:test": "npm run test --workspace @se-2/hardhat",
+    "hardhat:verify": "npm run verify --workspace @se-2/hardhat",
+    "postinstall": "husky install",
+    "ipfs": "npm run ipfs --workspace @se-2/nextjs",
+    "lint": "npm run next:lint && npm run hardhat:lint",
+    "next:build": "npm run build --workspace @se-2/nextjs",
+    "next:check-types": "npm run check-types --workspace @se-2/nextjs",
+    "next:format": "npm run format --workspace @se-2/nextjs",
+    "next:lint": "npm run lint --workspace @se-2/nextjs",
+    "next:serve": "npm run serve --workspace @se-2/nextjs",
+    "precommit": "lint-staged",
+    "start": "npm run dev --workspace @se-2/nextjs",
+    "test": "npm run hardhat:test",
+    "vercel": "npm run vercel --workspace @se-2/nextjs",
+    "vercel:login": "npm run vercel:login --workspace @se-2/nextjs",
+    "vercel:yolo": "npm run vercel:yolo --workspace @se-2/nextjs",
+    "verify": "npm run hardhat:verify"
+  },
+  "devDependencies": {
+    "husky": "~9.1.6",
+    "lint-staged": "~13.2.2"
+  },
+  "packageManager": "yarn@3.2.3",
+  "engines": {
+    "node": ">=20.18.3"
+  },
+  "dependencies": {
+    "@aztec/bb.js": "^2.1.4",
+    "@noir-lang/noir_js": "^1.0.0-beta.15",
+    "@zk-kit/lean-imt": "^2.2.4",
+    "hardhat": "2.22.19"
+  }
+}
